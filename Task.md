@@ -1,30 +1,36 @@
 Hi Aliaksander,
-Below please find the technical task. It would be good if you would be able to finish it till Monday (19.06.2017)- but if you will need more time, please let me know.
- Also keep in mind:
-We encourage questions and they should be sent to backend-assessment@veon.com (the email is working for outside senders).
-We prefer quality over quantity.
+
+Below please find the technical task. It would be good if you would be able to finish it till Monday (19.06.2017) - but if you will need more time, please let me know.
+
+Also keep in mind:
+* We encourage questions and they should be sent to backend-assessment@veon.com (the email is working for outside senders).
+* We prefer quality over quantity.
 The task: 
 ## Movie Ticket reservation system
  Implement a ticket reservation system for movies. The interactions with the system should be http/json based.
  ## Functionality
  ### Register a movie
  System should accept a json with following structure to be able to register a movie before any reservation can happen.
-     {
+```
+    {
         "imdbId": "tt0111161",
         "availableSeats": 100,
         "screenId": "screen_123456"
-    }     
+    }
+```  
 Where: 
 * `imdbId` is IMDB movie identifier
 * `availableSeats` the total seats available for this movie
 * `screenId` is an externally managed identifier of information when and where the movie is screened.
  ### Reserve a seat at the movie 
 System should allow to reserve a seat for the movie. It should consume a request with following json to reserve a single seat for the movie.
-     {
+```
+    {
         "imdbId": "tt0111161",
         "screenId": "screen_123456"
     }   
- 
+```
+
 Where:
  
 * `imdbId` is IMDB movie identifier
@@ -33,6 +39,7 @@ Where:
 ### Retrieve information about the movie 
 System should allow to see how many seats are reserved for a movie as well as the movie title.
 It should consume a request with `imdbId` and `screenId` and return following response:
+```
      {
         "imdbId": "tt0111161",
         "screenId": "screen_123456",
@@ -40,8 +47,9 @@ It should consume a request with `imdbId` and `screenId` and return following re
         "availableSeats": 100,
         "reservedSeats": 50
     }   
+```
  Where:
- * `imdbId` is IMDB movie identifier
+* `imdbId` is IMDB movie identifier
 * `screenId` is an externally managed identifier of information when and where the movie is screened.
 * `movieTitle` is the title of the movie
 * `availableSeats` the total seats available for this movie
