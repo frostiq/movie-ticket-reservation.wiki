@@ -1,11 +1,3 @@
-Hi Aliaksander,
-
-Below please find the technical task. It would be good if you would be able to finish it till Monday (19.06.2017) - but if you will need more time, please let me know.
-
-Also keep in mind:
-* We encourage questions and they should be sent to backend-assessment@veon.com (the email is working for outside senders).
-* We prefer quality over quantity.
-The task: 
 ## Movie Ticket reservation system
  Implement a ticket reservation system for movies. The interactions with the system should be http/json based.
  ## Functionality
